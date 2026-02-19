@@ -1,0 +1,100 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(-45deg, #667eea, #764ba2, #ff512f, #dd2476);
+    background-size:400% 400%;
+    animation: gradientMove 10s ease infinite;
+}
+
+/* Background Animation */
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    width:370px;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+    text-align:center;
+    color:white;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Card Animation */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(-20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+.input-box{
+    margin-bottom:15px;
+    text-align:left;
+}
+
+.input-box input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+}
+
+.btn-group{
+    display:flex;
+    justify-content:space-between;
+    margin-top:15px;
+}
+
+button{
+    width:48%;
+    padding:12px;
+    border:none;
+    border-radius:15px;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+/* Calculate Button */
+button:first-child{
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+    color:white;
+}
+
+/* Reset Button */
+.reset{
+    background:linear-gradient(45deg,#ff512f,#dd2476);
+    color:white;
+}
+
+.result{
+    margin-top:20px;
+    padding:15px;
+    border-radius:15px;
+    background:rgba(255,255,255,0.2);
+    transition:0.5s;
+}
